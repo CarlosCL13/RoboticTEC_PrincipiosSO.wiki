@@ -46,6 +46,12 @@ _Lógica sistema distribuido_
 ![d2](https://github.com/user-attachments/assets/42bf9c3c-adb6-444a-aa71-382356387e51)
 
 
+_Prototipo de hardware_
+![vv](https://github.com/user-attachments/assets/71a6f476-1164-4c39-b5a5-218adaa34eb1)
+
+_Prototipo de hardware_
+![f1](https://github.com/user-attachments/assets/80b980e5-a40b-4dd9-a1a2-dbf21dc80edd)
+
 
 
 
