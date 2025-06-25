@@ -60,7 +60,8 @@ Una vez el driver recibe la palabra más repetida debe mostrarse de alguna forma
 
 _Diseño de hardware realizado_
 
-Se puede observar el hardware construido por los estudiantes y completamente funcional.
+Se puede observar el hardware construido por los estudiantes y completamente funcional. Se debe recordar que son 2 estructuras de estas, una que presiona una tecla "0's" y otra que presiona "1's". Una vez se termina de escribir la palabra se enciende un led indicador. Las debidas conexiones son realizadad en protoboard.
+
 
 <img src="https://github.com/user-attachments/assets/80b980e5-a40b-4dd9-a1a2-dbf21dc80edd" width="300" />
 
