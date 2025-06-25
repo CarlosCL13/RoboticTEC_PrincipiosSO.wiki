@@ -10,5 +10,28 @@ Este proyecto integra todas estas áreas mediante el desarrollo de un sistema co
 
 **Ambiente de desarrollo**
 
+Sistema Operativo y Hardware
+SO: Linux
+Arquitectura: x86 64
+Kernel: Linux versión 5.x o superior, con soporte para la compilación e inserción de módulos personalizados
+Arduino: placa embebida compatible con Linux para el prototipo físico
+Servomotores: para simular la presión de teclas
+
+Lenguajes de programación
+C: Utilizado para desarrollar el driver y la biblioteca que interactúa con él, cliente-servidor y nodos, algoritmos
+Python: script de traducción de binario a ascii
+
+Herramientas de compilación 
+Compilador: GCC (version minima recomendada: 9.4.0) y 
+Make: Herramienta para automatizar la compilación de los distintos módulos
+
+Control de versiones y documentación
+GitHub: controlador de versiones 
+GitHub Wiki: Utilizado como espacio para la documentación externa
+
+Bibliotecas esenciales:
+• libc (para funciones basicas y gestión de memoria)
+• <linux/sched.h> 
+
 
 **Detalles del diseño**
