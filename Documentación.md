@@ -30,10 +30,20 @@ _Control de versiones y documentación_
 * GitHub: controlador de versiones 
 * GitHub Wiki: Utilizado como espacio para la documentación externa
 
+_Biblioteca_
+* Tkinter: para script visualizar binario a ascii
 
 
 
 **Detalles del diseño**
+
+_Diagrama de bloques del sistema_
+
+![d1 (1)](https://github.com/user-attachments/assets/b998974c-e95f-4dba-8b8a-c24e3a54ff93)
+
+
+_Lógica sistema distribuido_
+![d2](https://github.com/user-attachments/assets/42bf9c3c-adb6-444a-aa71-382356387e51)
 
 
 
