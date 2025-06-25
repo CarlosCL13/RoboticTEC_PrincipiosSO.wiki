@@ -53,12 +53,14 @@ La imagen anterior muestra el flujo del sistema, primeramente un cliente envia a
 
 
 _Prototipo de hardware_
+
 <img src="https://github.com/user-attachments/assets/71a6f476-1164-4c39-b5a5-218adaa34eb1" width="700" />
 
 Una vez el driver recibe la palabra más repetida debe mostrarse de alguna forma en el hardware, la solución propuesta fue realizar una especie de pistón el cual con la ayuda del ángulo de un servomotor mueve un palito de madera que presionará una tecla. Esto se realiza dos veces, pues se pensó en utilizar código binario, de esa forma cada letra se puede representar con 8 bits y posteriormente con un script de python traducirse a ascii
 
 
 _Diseño de hardware realizado_
+
 <img src="https://github.com/user-attachments/assets/80b980e5-a40b-4dd9-a1a2-dbf21dc80edd" width="300" />
 
 
