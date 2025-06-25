@@ -39,19 +39,27 @@ _Biblioteca_
 
 _Diagrama de bloques del sistema_
 
-![d1 (1)](https://github.com/user-attachments/assets/b998974c-e95f-4dba-8b8a-c24e3a54ff93)
+<img src="https://github.com/user-attachments/assets/b998974c-e95f-4dba-8b8a-c24e3a54ff93" width="800" />
+
+
 
 
 _Lógica sistema distribuido_
-![d2](https://github.com/user-attachments/assets/42bf9c3c-adb6-444a-aa71-382356387e51)
+
+<img src="https://github.com/user-attachments/assets/42bf9c3c-adb6-444a-aa71-382356387e51" width="1000" />
+
+La imagen anterior muestra el flujo del sistema, primeramente un cliente envia al servidor un archivo de texto cifrado (con xor) , el servidor lo recibe y lo descripta, luego cuenta la cantidad de palabras totales y lo divide en 3 fragmentos iguales, cada uno de estos se dirige a un nodo. El nodo por su parte cuenta con dos algoritmos, el preprocesado que se encarga de preparar el archivo de texto, eliminando caracteres especiales, números, mayúsculas, de forma que el texto quede con un formato "uniforme" para luego con un algoritmo de conteo hacer un mapeo de todas las palabras y la cantidad de repeticiones. Este proceso lo realizan los 3 modos en paralelo, pues estos son como miniservidores. Finalmente, los nodos envian el conteo individualizado al servidor, el cual sintetiza esto y elige la palabras más repetida para enviarla al driver.
+
 
 
 _Prototipo de hardware_
-![vv](https://github.com/user-attachments/assets/71a6f476-1164-4c39-b5a5-218adaa34eb1)
+<img src="https://github.com/user-attachments/assets/71a6f476-1164-4c39-b5a5-218adaa34eb1" width="700" />
 
-_Prototipo de hardware_
-![f1](https://github.com/user-attachments/assets/80b980e5-a40b-4dd9-a1a2-dbf21dc80edd)
+Una vez el driver recibe la palabra más repetida debe mostrarse de alguna forma en el hardware, la solución propuesta fue realizar una especie de pistón el cual con la ayuda del ángulo de un servomotor mueve un palito de madera que presionará una tecla. Esto se realiza dos veces, pues se pensó en utilizar código binario, de esa forma cada letra se puede representar con 8 bits y posteriormente con un script de python traducirse a ascii
 
+
+_Diseño de hardware realizado_
+<img src="https://github.com/user-attachments/assets/80b980e5-a40b-4dd9-a1a2-dbf21dc80edd" width="300" />
 
 
 
