@@ -60,14 +60,15 @@ Una vez el driver recibe la palabra más repetida debe mostrarse de alguna forma
 
 _Diseño de hardware realizado_
 
-Se puede observar el prototipo de hardware construido por los estudiantes y completamente funcional.
+Se puede observar el hardware construido por los estudiantes y completamente funcional.
 
 <img src="https://github.com/user-attachments/assets/80b980e5-a40b-4dd9-a1a2-dbf21dc80edd" width="300" />
 
 
+
 _Script de python_
 
-Esta es la ventana que verá el usuario, se van colocando en tiempo real los 0's y 1's que van presionando los pistones y a la vez se ve la traducción y finalmente la palabra más se repite en el texto.
+Esta es la ventana que verá el usuario, se van colocando en tiempo real los 0's y 1's que van presionando los pistones y a la vez se ve la traducción y finalmente la palabra que más se repite en el texto.
 
 <img src="https://github.com/user-attachments/assets/7ad59749-aa06-4b38-a6de-477ba1e0ae62" width="400" /> 
 
